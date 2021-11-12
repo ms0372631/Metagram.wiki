@@ -19,5 +19,34 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-|   |   |   |
-|   |   |   |
+| `user_id` | integer | not null, indexed |
+| `create_at` | datetime | not null |
+| `update_time` | datetime | not null |
+* index on `user_id`
+## comments
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null, indexed |
+| `post_id` | integer | not null, indexed |
+| `create_at` | datetime | not null |
+| `update_at` | datetime | not null  |
+* indexed on `user_id`
+* indexed on `post_id`
+## likes
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null, indexed |
+| `comment_id` | integer | not null, indexed |
+| `create_at` | integer | not null, index |
+## messages
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null, indexed |
+| `create_at` | integer | not null, indexed |
+* indexed on `user_id`
