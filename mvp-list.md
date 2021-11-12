@@ -5,9 +5,17 @@ Metagram, a instagram, is a social media application that allows users to public
 * Users can sign up, sign in, and log out.
 * Users can use a demo login to try the site
 * Users can't user certain features without logging in (creating posts & likes)
-### 3. Posts
+### 3. Posts (11/22/2021, 2 days)
 * Logged in users can create posts of photo
 * Users can view a list of posts
 * Logged in users can edit existing posts
-### 4. Likes
-* 
+### 4. Comments (11/24/2021, 2 days)
+* Logged in users can leave comments on posts
+* Logged in users can also leave children comments under main comments 
+### 5. Likes (11/26/2021, 2 days)
+* Logged in users can 'like' posts and comments
+* The like count is displayed for each post and comment
+### 6. stories (11/28/2021, 2 days)
+* Logged in users can post multiple short videos that exist for 24 hours
+### 7. messages (11/30/2021, 2 days)
+* Logged in users can start private conversation with another logged in user
