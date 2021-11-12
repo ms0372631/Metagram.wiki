@@ -5,4 +5,9 @@ Metagram, a instagram, is a social media application that allows users to public
 * Users can sign up, sign in, and log out.
 * Users can use a demo login to try the site
 * Users can't user certain features without logging in (creating posts & likes)
-## 3. Comments 
+### 3. Posts
+* Logged in users can create posts of photo
+* Users can view a list of posts
+* Logged in users can edit existing posts
+### 4. Likes
+* 
