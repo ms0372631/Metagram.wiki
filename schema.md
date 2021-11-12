@@ -23,7 +23,7 @@
 | `create_at` | datetime | not null |
 | `update_time` | datetime | not null |
 * index on `user_id`
-## comments
+## `comments`
 
 | column name | data type | details |
 |---|---|---|
@@ -34,7 +34,7 @@
 | `update_at` | datetime | not null  |
 * indexed on `user_id`
 * indexed on `post_id`
-## likes
+## `likes`
 
 | column name | data type | details |
 |---|---|---|
@@ -42,7 +42,7 @@
 | `user_id` | integer | not null, indexed |
 | `comment_id` | integer | not null, indexed |
 | `create_at` | integer | not null, index |
-## messages
+## `messages`
 
 | column name | data type | details |
 |---|---|---|
