@@ -43,6 +43,14 @@
 | `comment_id` | integer | not null, indexed |
 | `create_at` | integer | not null, index |
 * indexed on `user_id`
+## `stories`
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null, indexed |
+| `create_at` | integer | not null, indexed |
+* indexed on `user_id`
 ## `messages`
 
 | column name | data type | details |
