@@ -37,7 +37,7 @@
 | `update_at` | datetime | not null  |
 * `author_id` references `users`
 * `post_id` references `posts`
-* index on `[:author_id, :post_id], unique: true'
+* index on `[:author_id, :post_id], unique: true`
 ## `likes`
 
 | column name | data type | details |
