@@ -15,7 +15,7 @@ Metagram, a instagram clone, is a social media application that allows users to 
 ### 5. Likes (11/26/2021, 2 days)
 * Logged in users can 'like' posts and comments
 * The like count is displayed for each post and comment
-### 6. stories (11/28/2021, 2 days)
+### 6. Stories (11/28/2021, 2 days)
 * Logged in users can post multiple short videos that exist for 24 hours
-### 7. messages (11/30/2021, 2 days)
+### 7. Messages (11/30/2021, 2 days)
 * Logged in users can start private conversation with another logged in user
