@@ -11,7 +11,7 @@
 | `session_token` | string | not null, indexed, unique |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* user_id references `users`
+* `user_id` references `users`
 * index on `[:username, :email, :session_token], unique: true`
 ## `posts`
 
@@ -49,7 +49,7 @@
 | `create_at` | integer | not null, indexed |
 * `user_id` references `users`
 * `post_id` references `post_id`
-* indexed on `[:author_id, :post_id], unique: true`
+* index on `[:author_id, :post_id], unique: true`
 ## `stories`
 
 | column name | data type | details |
@@ -58,7 +58,7 @@
 | `author_id` | integer | not null, indexed |
 | `create_at` | integer | not null, indexed |
 * `author_id` references `users`
-* indexed on `author_id, unique: true`
+* index on `author_id, unique: true`
 ## `messages`
 
 | column name | data type | details |
