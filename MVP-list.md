@@ -1,5 +1,5 @@
 MVP List
-Metagram, a instagram clone, is a social media application that allows users to publicly/privately share photos and short videos that can be viewed, commented and liked by followers, and the user can do vice versa to other users that he/she follows.
+Metagram, a instagram clone, is a social media application that allows users to publicly/privately share photos and short videos that can be viewed, commented and liked by followers, and the user also can do the same to other users that he/she follows.
 ### 1. Hosting on Heroku (11/19/2021)
 ### 2. New account creation, login, and guest/demo login (11/20/2021, 2 days)
 * Users can sign up, sign in, and log out.
