@@ -11,7 +11,7 @@
 | `session_token` | string | not null, indexed, unique |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* foreign_key: :user_id
+* user_id references `users`
 * index on `[:username, :email, :session_token], unique: true`
 ## `posts`
 
