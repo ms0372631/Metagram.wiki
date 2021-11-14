@@ -30,9 +30,9 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `body` | text | not null |
 | `author_id` | integer | not null, indexed |
 | `post_id` | integer | not null, indexed |
+| `body` | text | not null |
 | `create_at` | datetime | not null |
 | `update_at` | datetime | not null  |
 * `author_id` references `users`
