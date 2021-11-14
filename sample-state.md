@@ -17,7 +17,28 @@
       1: {
         id: 1,
         author_id: 22,
-        
+        photo_url: "tesla_model_X.png",
+        body: "This car is so fast!"
+      },
+      2: {
+        id: 2,
+        author_id: 22,
+        photo_url: "tesla_model_3.png",
+        body: "This is another fast car"
+      }
+    },
+    comments: {
+      1: {
+        id: 1,
+        author_id: 11,
+        post_id: 1
+        body: "This car is so fast!"
+      },
+      2: {
+        id: 2,
+        author_id: 22,
+        photo_url: "tesla_model_3.png",
+        body: "This is another fast car"
       }
     }
   }
