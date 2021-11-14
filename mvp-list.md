@@ -20,3 +20,5 @@ Metagram, a instagram clone, is a social media application that allows users to 
 * Logged in users can post multiple short videos that exist for 24 hours
 ### 7. Messages (11/30/2021, 2 days)
 * Logged in users can start private conversation with another logged in user
+### 8. Production README
+* Production README (12/1/2021, 0.5 day)
