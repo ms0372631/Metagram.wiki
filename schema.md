@@ -48,7 +48,7 @@
 | `comment_id` | integer | indexed |
 | `create_at` | integer | not null, indexed |
 * `user_id` references `users`
-* `post_id` references `post_id`
+* `post_id` references `posts`
 * index on `[:author_id, :post_id], unique: true`
 ## `stories`
 
