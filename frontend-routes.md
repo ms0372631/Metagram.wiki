@@ -14,5 +14,5 @@
    * ` `PostForm`
 *  `/posts/:postId`
    * `PostShow`
-* `/posts/:postId/edit
+* `/posts/:postId/edit`
    * `PostForm`
