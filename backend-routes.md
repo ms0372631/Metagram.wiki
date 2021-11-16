@@ -22,7 +22,6 @@
 * `POST /api/comments` - creates a post
 * `PATCH /api/comments/:id` - edit a post
 * `DELETE /api/comments/:id` - remove a post
-* `GET
 ## `likes`
 * `POST /api/likes` - creates a like
 * `DELETE /api/likes/:id` - remove a like
