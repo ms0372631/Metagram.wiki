@@ -1,8 +1,8 @@
 ## Frontend Routes
 * `/`
- *`Splash`
+   *`Splash`
 * `/login`
- * `SessionForm`
+   * `SessionForm`
 * `/feed`
- * `PostIndex`
-  * `PostIndexItem`
+   * `PostIndex`
+     * `PostIndexItem`
