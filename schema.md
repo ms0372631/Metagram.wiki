@@ -44,8 +44,8 @@
 |---|---|---|
 | `id` | integer | not null, primary key |
 | `author_id` | integer | not null, indexed |
-| `post_id` | integer | indexed |
-| `comment_id` | integer | indexed |
+| `post_id` | integer | not null, indexed |
+| `comment_id` | integer | not null, indexed |
 | `create_at` | integer | not null, indexed |
 * `user_id` references `users`
 * `post_id` references `posts`
