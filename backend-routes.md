@@ -29,7 +29,7 @@
 * `POST /api/comments` - creates a story
 * `DELETE /api/comments` - remove a story
 ## `messages`
-* `GET /api/messages` - returns relevant messages (filtered by `data`/`params)
+* `GET /api/messages` - returns relevant messages (filtered by `data`/`params`)
 * `GET /api/messages/:id` - returns message
 * `POST /api/messages` - creates a message
 * `PATCH /api/messages/:id` - edit a message
