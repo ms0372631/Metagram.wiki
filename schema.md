@@ -24,7 +24,7 @@
 | `create_at` | datetime | not null |
 | `update_time` | datetime | not null |
 * `author_id` references `users`
-* index on `author_id, unique: true`
+* index on `:author_id, unique: true`
 ## `comments`
 
 | column name | data type | details |
@@ -43,7 +43,7 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `user_id` | integer | not null, indexed |
+| `author_id` | integer | not null, indexed |
 | `post_id` | integer | indexed |
 | `comment_id` | integer | indexed |
 | `create_at` | integer | not null, indexed |
