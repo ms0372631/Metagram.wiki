@@ -35,4 +35,5 @@
 * `POST /api/messages` - creates a message
 * `PATCH /api/messages/:id` - edit a message
 * `DELETE /api/messages/:id` - remove a message
+
 Note: likes does do not include a GET route because we will have these routes render the api/posts/show.json.jbuilder view. See [Sample State](https://github.com/ms0372631/Metagram/wiki/sample-state).
