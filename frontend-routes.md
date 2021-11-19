@@ -14,5 +14,9 @@
    * `PostForm`
 *  `/posts/:postId`
    * `PostShow`
-* `/posts/:postId/edit`
-   * `PostForm`
+*  `/direct/inbox`
+   * `MessageIndex`
+*  `/direct/:userId`
+   * `MessageShow`
+
+
